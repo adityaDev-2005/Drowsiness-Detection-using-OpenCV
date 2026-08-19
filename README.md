@@ -9,30 +9,6 @@ The system can operate in two modes:
 
 ---
 
-## Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [System Architecture](#system-architecture)
-- [How It Works](#how-it-works)
-- [Eye Aspect Ratio](#eye-aspect-ratio)
-- [Drowsiness Detection Logic](#drowsiness-detection-logic)
-- [Project Structure](#project-structure)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Running the Live Detector](#running-the-live-detector)
-- [Running the Evaluation](#running-the-evaluation)
-- [Ground Truth Annotations](#ground-truth-annotations)
-- [Evaluation Metrics](#evaluation-metrics)
-- [Evaluation Results](#evaluation-results)
-- [File Description](#file-description)
-- [Limitations](#limitations)
-- [Future Improvements](#future-improvements)
-- [Technologies Used](#technologies-used)
-- [Author](#author)
-
----
-
 # Overview
 
 Drowsiness is an important safety concern in situations such as driving and operating machinery.
