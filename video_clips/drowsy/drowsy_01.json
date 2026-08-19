@@ -1,0 +1,25 @@
+{
+    "video": "drowsy_01.mp4",
+    "duration": 10,
+    "fps": 20.0,
+    "annotations": [
+        {
+            "start": 0,
+            "end": 3,
+            "label": "awake",
+            "instruction": "Keep your eyes open normally"
+        },
+        {
+            "start": 3,
+            "end": 7,
+            "label": "drowsy",
+            "instruction": "Close your eyes and simulate drowsiness"
+        },
+        {
+            "start": 7,
+            "end": 10,
+            "label": "awake",
+            "instruction": "Open your eyes normally"
+        }
+    ]
+}

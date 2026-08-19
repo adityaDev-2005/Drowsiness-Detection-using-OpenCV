@@ -1,0 +1,13 @@
+{
+    "video": "awake_01.mp4",
+    "duration": 10,
+    "fps": 20.0,
+    "annotations": [
+        {
+            "start": 0,
+            "end": 10,
+            "label": "awake",
+            "instruction": "Keep your eyes open normally"
+        }
+    ]
+}
