@@ -50,7 +50,8 @@ The project also includes an evaluation pipeline that compares detector predicti
 - Precision calculation
 - F1-score calculation
 
-<img width="333" height="217" alt="image" src="https://github.com/user-attachments/assets/c0eeb114-9535-4a8c-a653-5588693618d5" />
+<img width="333" height="241" alt="image" src="https://github.com/user-attachments/assets/de5fe81b-0da5-45c6-8c37-b7eaebb1b1cb" />
+
 
 
 ## Visualization
